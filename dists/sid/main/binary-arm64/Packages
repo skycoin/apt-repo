@@ -1,0 +1,84 @@
+Package: skyrepo
+Version: 1.3.103-3
+Architecture: all
+Depends: 
+Replaces: skybian
+Conflicts: skybian
+Provides: skybian
+Maintainer: Skycoin
+Priority: optional
+Section: web
+Filename: pool/main/s/skyrepo/skyrepo_1.3.103-3_all.deb
+Size: 11852
+SHA512: 39325c5355ffb6b3d02fba998b336bce0891fdf255f0f80eb7a25e4f06e80c8adeb94b96a1cb4a935421294eb45b0f392b2d2be22d72791b64038921a6481a02
+SHA256: bd7c72f5508209954d8ec179a2f8f49b2604a8dd379882ee61fdc8c0306cabdb
+SHA1: c696602a4bdeee2dec541cf37a62fee9107eaf4b
+MD5sum: 6c52068d54dec560c52bed530b828ac0
+Description: Skycoin apt repo configuration, signing key, install-skywire service + skybian-style autoconfig payload - debian package
+
+Package: skywire-autoupdate
+Version: 1.3.116-1
+Architecture: all
+Depends: skywire-bin, curl, zstd
+Suggests: golang
+Maintainer: Skycoin
+Priority: optional
+Section: web
+Filename: pool/main/s/skywire-autoupdate/skywire-autoupdate_1.3.116-1_all.deb
+Size: 10604
+SHA512: 07c0b89b72eaf8d3102cd6fd6dda1676700d0c60330f571e0b2b182479f28c70e69ec996c2f9dad5d01aae5913910db560d4dac8a472dc904dd5444dde630c1c
+SHA256: 0dde8b5043bb28dab76b15a5c29e59dee16850fc90ce66232bfcd3cfadebe43e
+SHA1: f3a75c722c00d8098d735d32b29543ec6019515a
+MD5sum: db06acc27eecf81ab7d70d7ff5392725
+Description: Skywire auto-updater: installs the latest develop binary daily (or builds from source) - debian package
+
+Package: skywire-bin
+Version: 1.3.116-1
+Architecture: arm64
+Depends: 
+Recommends: iptables
+Provides: skywire
+Maintainer: skycoin
+Priority: optional
+Section: web
+Filename: pool/main/s/skywire-bin/skywire-bin_1.3.116-1_arm64.deb
+Size: 78710816
+SHA512: e1a24718405831026e0d7455514a72b3fb6afcfc05910f505589997bfa52779c4e4c8de1f49eb0baa2b153144b12558ea035c940bd9951575609400fcff55297
+SHA256: 5d79bde278c77a73809357f3a69dcd667734e36a57fbd13e6f1e8c906869c851
+SHA1: ca72aa8bb8e1777327d180472e6edb9748d1ad57
+MD5sum: 120116abc21390338c1c4dc57c1ac0a9
+Description: Skywire: Decentralize the web. Skycoin.com. Debian package
+
+Package: skywire-docker-autopull
+Version: 1.3.101-4
+Architecture: all
+Depends: 
+Maintainer: Skycoin
+Priority: optional
+Section: web
+Filename: pool/main/s/skywire-docker-autopull/skywire-docker-autopull_1.3.101-4_all.deb
+Size: 2036
+SHA512: cfaca2a788fa4a97743848bebdd089cee9251f2c35c99b6a63a6b93a73495bc22baf9edf5e7ec694b5237ca797a1bef0e809d533253809376c662251359e4e66
+SHA256: 3257deac7b0d0412364eabfad96f5460b21012315883cce49e179fdfcdf47ea8
+SHA1: 0e881eb0ce7663306e464e36c6a1e891224e2743
+MD5sum: 9d29f354526339266556fad868da1e7b
+Description: Skywire Docker deployment auto-updater: pulls latest image and recreates containers - debian package
+
+Package: skywire-tinygo-bin
+Version: 1.3.116-1
+Architecture: arm64
+Depends: 
+Recommends: iptables
+Provides: skywire
+Conflicts: skywire-bin
+Maintainer: skycoin
+Priority: optional
+Section: web
+Filename: pool/main/s/skywire-tinygo-bin/skywire-tinygo-bin_1.3.116-1_arm64.deb
+Size: 59114636
+SHA512: 58010f43c9a2d5cd125f696d144cdf1441bc9a2e2ea6c7d9f87ceee436f7eadf9338d216f5acb881b45152e090fa4d5d608cd755816ef1dd6e9fb1c835cbaada
+SHA256: 8b7c4d5e9206422c9fb2beea332d097d84d1f02ecf44fe2958533517a2cf24f6
+SHA1: fbc00b8cc01c7b0359c54ee5c744d8b96f0686f0
+MD5sum: 9d73d2b5e8da2f22f6fb9126816326c3
+Description: Skywire built with TinyGo (experimental). Skycoin.com. Debian package
+
