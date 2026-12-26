@@ -95,7 +95,7 @@ exited):
 ```
 curl -Lo skyrepo.deb https://deb.theskywirenetwork.net/skyrepo.deb \
   && sudo dpkg -i skyrepo.deb && rm skyrepo.deb \
-  && NOAUTOCONFIG=true sudo apt install skywire-bin
+  && sudo NOAUTOCONFIG=true apt install skywire-bin
 # then, from a fresh session (ssh, or a second pty exec):
 sudo systemctl start skywire-autoconfig.service
 ```
