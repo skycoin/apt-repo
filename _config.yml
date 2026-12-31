@@ -1,0 +1,9 @@
+title: Skywire apt repository
+description: Install Skywire with apt, pacman or the install command generator.
+url: https://deb.skywire.dev
+image: /og-skywire-card.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /og-skywire-card.jpg
